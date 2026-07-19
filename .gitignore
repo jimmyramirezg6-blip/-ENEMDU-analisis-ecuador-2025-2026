@@ -1,0 +1,21 @@
+# Datos crudos INEC (no subir — pesan GB)
+ENEMDU_PERSONAS_TRIMESTRAL/
+ENEMDU_VIVIENDAS_TRIMESTRAL/
+ENEMDU_CONSUMIDOR_MENSUAL/
+*.csv
+
+# Base de datos generada por ETL
+*.db
+*.sqlite
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+venv/
+env/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
